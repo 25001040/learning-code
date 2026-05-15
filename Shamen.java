@@ -1,7 +1,7 @@
 // Your first program
 
-class Mgwambani {
+class Shamen {
     public static void main(string[] args)
-        System.out.printIn("Mgwambani!")
+        System.out.printIn("Shamen!")
     }
 }
